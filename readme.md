@@ -1,12 +1,14 @@
 # 易宿酒店预订平台
 
+## Automatic rendering / 自动渲染
 
+[![Render gallery](https://github.com/Kevin0412/easy-stay/actions/workflows/render-gallery.yml/badge.svg)](https://github.com/Kevin0412/easy-stay/actions/workflows/render-gallery.yml)
 
+![Generated preview](docs/generated/preview.webp)
 
+Actual Chromium capture of the built H5 user client using a mobile viewport, without a production backend or credentials. The admin App currently returns null and is not presented as a finished screen.
 
-
-
-
+[Download workflow artifacts](https://github.com/Kevin0412/easy-stay/actions).
 
 ## 一、项目目标
 
@@ -996,13 +998,3 @@ distributionUrl=https\://mirrors.cloud.tencent.com/gradle/gradle-8.3-all.zip
 | client-android | Android 客户端（Taro RN） | ✅ 稳定 |
 
 ---
-
-## Automatic rendering / 自动渲染
-
-[![Render gallery](https://github.com/Kevin0412/easy-stay/actions/workflows/render-gallery.yml/badge.svg)](https://github.com/Kevin0412/easy-stay/actions/workflows/render-gallery.yml)
-
-![Generated preview](docs/generated/preview.webp)
-
-Actual Chromium capture of the built H5 user client using a mobile viewport, without a production backend or credentials. The admin App currently returns null and is not presented as a finished screen.
-
-[Download workflow artifacts](https://github.com/Kevin0412/easy-stay/actions).
